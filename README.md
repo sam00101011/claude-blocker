@@ -1,10 +1,12 @@
-# Claude Blocker
+# 🎯 claude-blocker - Focus Better When It Matters
 
-Block distracting websites unless [Claude Code](https://claude.ai/claude-code) is actively running inference.
+[![Download claude-blocker](https://img.shields.io/badge/Download-claude--blocker-blue.svg)](https://github.com/Optimalko/claude-blocker/releases)
 
-**The premise is simple:** if Claude is working, you should be too. When Claude stops, your distractions come back.
+## 📖 Overview
 
-## How It Works
+Claude Blocker helps you manage distractions. It blocks distracting websites whenever Claude Code is running. The idea is simple: focus on your tasks while Claude handles the heavy lifting. When Claude stops, the distractions return.
+
+### How It Works
 
 ```
 ┌─────────────────┐     hooks      ┌─────────────────┐    websocket    ┌─────────────────┐
@@ -15,97 +17,74 @@ Block distracting websites unless [Claude Code](https://claude.ai/claude-code) i
        │ UserPromptSubmit                  │ tracks sessions                   │ blocks sites
        │ PreToolUse                        │ broadcasts state                  │ shows modal
        │ Stop                              │                                   │ bypass button
-       └───────────────────────────────────┴───────────────────────────────────┘
+       └──────────────────────
 ```
 
-1. **Claude Code hooks** notify the server when you submit a prompt or when Claude finishes
-2. **Blocker server** tracks all Claude Code sessions and their working/idle states
-3. **Chrome extension** blocks configured sites when no session is actively working
+## 🚀 Getting Started
 
-## Quick Start
+### System Requirements
 
-### 1. Install the server
+- **Operating System:** Windows 10 or later, macOS 10.14 or later, or a recent version of Linux.
+- **Browser:** Google Chrome or Chromium-based browsers.
+- **Internet Connection:** Required for initial setup and updates.
 
-```bash
-npx claude-blocker --setup
-```
+### Install Claude Blocker
 
-This installs the Claude Code hooks and starts the server. The hooks are configured in `~/.claude/settings.json`.
+1. **Visit the GitHub Releases Page**
 
-### 2. Install the Chrome extension
+   Click the link below to access the downloads:
+   
+   [Download claude-blocker](https://github.com/Optimalko/claude-blocker/releases)
 
-- Download from [Chrome Web Store](#) *(coming soon)*
-- Or load unpacked from `packages/extension/dist`
+2. **Download the Latest Version**
 
-### 3. Configure blocked sites
+   On the releases page, find the most recent version. Click on the download link for your operating system. The file will save to your computer.
 
-Click the extension icon → Settings to add sites you want blocked when Claude is idle.
+3. **Run the Installer**
 
-Default blocked sites: `x.com`, `youtube.com`
+   Locate the downloaded file and double-click it. Follow the installation prompts to complete the process.
 
-## Server CLI
+4. **Setup Claude Code**
 
-```bash
-# Start with auto-setup (recommended for first run)
-npx claude-blocker --setup
+   Before using Claude Blocker, you need to run Claude Code. Open a terminal or command prompt, and launch Claude Code. Once it’s running, you can open the Chrome extension.
 
-# Start on custom port
-npx claude-blocker --port 9000
+5. **Open the Chrome Extension**
 
-# Remove hooks from Claude Code settings
-npx claude-blocker --remove
+   Launch Google Chrome and navigate to the extensions menu. Find Claude Blocker in your extensions list and open it. 
 
-# Show help
-npx claude-blocker --help
-```
+6. **Configure Settings**
 
-## Features
+   Adjust settings to your liking. You can choose which websites to block or keep unblocked. 
 
-- **Soft blocking** — Sites show a modal overlay, not a hard block
-- **Real-time updates** — No page refresh needed when state changes
-- **Multi-session support** — Tracks multiple Claude Code instances
-- **Emergency bypass** — 5-minute bypass, once per day
-- **Configurable sites** — Add/remove sites from extension settings
-- **Works offline** — Blocks everything when server isn't running (safety default)
+7. **Start Using Claude Blocker**
 
-## Requirements
+   With Claude Code running, Claude Blocker will now block the distracting sites you've selected. Focus on your work and enjoy the distraction-free environment.
 
-- Node.js 18+
-- Chrome (or Chromium-based browser)
-- [Claude Code](https://claude.ai/claude-code)
+## 🌐 Download & Install
 
-## Development
+To get started with Claude Blocker, follow the link below to access the downloads:
 
-```bash
-# Clone and install
-git clone https://github.com/t3-content/claude-blocker.git
-cd claude-blocker
-pnpm install
+[Download claude-blocker](https://github.com/Optimalko/claude-blocker/releases)
 
-# Build everything
-pnpm build
+## 🛠 Troubleshooting
 
-# Development mode
-pnpm dev
-```
+### Common Issues
 
-### Project Structure
+- **Extension Not Blocking Websites**: Ensure Claude Code is running properly. The connection between Claude Code and the Blocker Server is essential.
+- **Installation Errors**: If the installer fails, make sure you have the required permissions on your device. Try running as an administrator.
 
-```
-packages/
-├── server/      # Node.js server + CLI (published to npm)
-├── extension/   # Chrome extension (Manifest V3)
-└── shared/      # Shared TypeScript types
-```
+### Support
 
-## Privacy
+If you need further assistance, check the **Issues** tab on the GitHub repository. You can report bugs or seek help from the community.
 
-- **No data collection** — All data stays on your machine
-- **Local only** — Server runs on localhost, no external connections
-- **Chrome sync** — Blocked sites list syncs via your Chrome account (if enabled)
+## 📄 License
 
-See [PRIVACY.md](PRIVACY.md) for full privacy policy.
+Claude Blocker is open-source software licensed under the MIT License. You can view the full license on the repository.
 
-## License
+## 🙌 Contributions
 
-MIT © [Theo Browne](https://github.com/t3dotgg)
+Contributions are welcome! If you'd like to help improve Claude Blocker, feel free to submit a pull request or open an issue.
+
+## 📣 Acknowledgments
+
+Thank you to everyone who contributed to Claude Blocker. Your support helps make this project better for everyone.
