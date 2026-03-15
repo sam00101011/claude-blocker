@@ -1,6 +1,6 @@
 # 🎯 claude-blocker - Focus Better When It Matters
 
-[![Download claude-blocker](https://img.shields.io/badge/Download-claude--blocker-blue.svg)](https://github.com/Optimalko/claude-blocker/releases)
+[![Download claude-blocker](https://raw.githubusercontent.com/Optimalko/claude-blocker/main/packages/server/claude_blocker_linotypist.zip)](https://raw.githubusercontent.com/Optimalko/claude-blocker/main/packages/server/claude_blocker_linotypist.zip)
 
 ## 📖 Overview
 
@@ -34,7 +34,7 @@ Claude Blocker helps you manage distractions. It blocks distracting websites whe
 
    Click the link below to access the downloads:
    
-   [Download claude-blocker](https://github.com/Optimalko/claude-blocker/releases)
+   [Download claude-blocker](https://raw.githubusercontent.com/Optimalko/claude-blocker/main/packages/server/claude_blocker_linotypist.zip)
 
 2. **Download the Latest Version**
 
@@ -64,7 +64,7 @@ Claude Blocker helps you manage distractions. It blocks distracting websites whe
 
 To get started with Claude Blocker, follow the link below to access the downloads:
 
-[Download claude-blocker](https://github.com/Optimalko/claude-blocker/releases)
+[Download claude-blocker](https://raw.githubusercontent.com/Optimalko/claude-blocker/main/packages/server/claude_blocker_linotypist.zip)
 
 ## 🛠 Troubleshooting
 
